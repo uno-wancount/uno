@@ -1,4 +1,4 @@
-import asyncio, json, os, urllib.request, urllib.parse
+import asyncio, hashlib, json, os, shutil, urllib.request, urllib.parse
 import edge_tts
 
 TEXT = 'WAWAN X HOUND'
@@ -28,9 +28,18 @@ async def gen_one(req):
     rid = str(req.get('id', 'manual'))
     text = str(req.get('text', TEXT))[:500]
     voice = str(req.get('voice', 'id-ID-ArdiNeural'))
-    path = f'samples/req-{rid}.mp3'
-    await edge_tts.Communicate(text, voice).save(path)
-    print('request', rid, voice, os.path.getsize(path))
+    key = hashlib.sha256(f'{voice}|{text}'.encode()).hexdigest()
+    cache_path = f'cache/{key}.mp3'
+    dest = f'samples/req-{rid}.mp3'
+    if os.path.exists(cache_path) and os.path.getsize(cache_path) > 1000:
+        shutil.copyfile(cache_path, dest)
+        print('request', rid, voice, 'cache-hit', os.path.getsize(dest))
+        return
+    await edge_tts.Communicate(text, voice).save(dest)
+    print('request', rid, voice, os.path.getsize(dest))
+    os.makedirs('cache', exist_ok=True)
+    shutil.copyfile(dest, cache_path)
+    print('cache tersimpan', cache_path)
 
 def gen_google():
     for label, tl in [('google-id', 'id'), ('google-en', 'en')]:

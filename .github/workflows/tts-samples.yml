@@ -14,10 +14,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Cache pip
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: pip-edge-tts-v1
+          restore-keys: |
+            pip-edge-tts-
       - name: Generate TTS samples
         run: |
           pip install --quiet edge-tts
           python3 gen_tts.py
+      - name: Simpan cache permanen ke main
+        if: always()
+        run: |
+          if [ -d cache ]; then
+            git config user.email "actions@github.com"
+            git config user.name "github-actions[bot]"
+            git add cache
+            if ! git diff --cached --quiet; then
+              git commit -m "cache tts"
+              git push origin HEAD:main
+            fi
+          fi
       - name: Push branch tts-samples
         run: |
           mkdir -p /tmp/out
