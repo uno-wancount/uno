@@ -63,7 +63,7 @@ async def main():
         await gen_one(req)
     else:
         await gen_edge()
-    gen_google()
+        gen_google()
     print('selesai:', sorted(os.listdir('samples')))
 
 asyncio.run(main())

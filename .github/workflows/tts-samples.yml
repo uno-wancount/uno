@@ -14,17 +14,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Cache pip
+      - name: Cache venv edge-tts
+        id: venvcache
         uses: actions/cache@v4
         with:
-          path: ~/.cache/pip
-          key: pip-edge-tts-v1
+          path: .venv
+          key: venv-edge-tts-v1
           restore-keys: |
-            pip-edge-tts-
-      - name: Generate TTS samples
+            venv-edge-tts-
+      - name: Install edge-tts ke venv (hanya saat cache miss)
+        if: steps.venvcache.outputs.cache-hit != 'true'
         run: |
-          pip install --quiet edge-tts
-          python3 gen_tts.py
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet edge-tts
+      - name: Generate TTS
+        run: .venv/bin/python gen_tts.py
       - name: Simpan cache permanen ke main
         if: always()
         run: |
@@ -37,7 +41,8 @@ jobs:
               git push origin HEAD:main
             fi
           fi
-      - name: Push branch tts-samples
+      - name: Push branch tts-samples (mode default saja)
+        if: hashFiles('gen_tts_request.json') == ''
         run: |
           mkdir -p /tmp/out
           cp -r samples /tmp/out/
