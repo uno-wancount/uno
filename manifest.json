@@ -1,0 +1,902 @@
+[
+ {
+  "index": 0,
+  "file": "0000.jpg",
+  "jawaban": "TANTANGAN SERU",
+  "deskripsi": "Gambar tang (huruf G dicoret), tangan dan tanda seru (pentung)."
+ },
+ {
+  "index": 1,
+  "file": "0001.jpg",
+  "jawaban": "TENAGA LISTRIK",
+  "deskripsi": "Gambar huruf TE, ular naga dan tegangan listrik (petir)."
+ },
+ {
+  "index": 2,
+  "file": "0002.jpg",
+  "jawaban": "SARUNG BANTAL",
+  "deskripsi": "Gambar sarung dan bantal."
+ },
+ {
+  "index": 3,
+  "file": "0003.jpg",
+  "jawaban": "ALAS KAKI",
+  "deskripsi": "Gambar huruf A, orang mengelas dan kaki."
+ },
+ {
+  "index": 4,
+  "file": "0004.jpg",
+  "jawaban": "POTONGAN HARGA",
+  "deskripsi": "Gambar pot bunga, tong, huruf AN, dan harga diskon (bandrol 5$)."
+ },
+ {
+  "index": 5,
+  "file": "0005.jpg",
+  "jawaban": "TUANG AIR",
+  "deskripsi": "Gambar orang tua membawa tongkat, huruf NG, dan tetesan air."
+ },
+ {
+  "index": 6,
+  "file": "0006.jpg",
+  "jawaban": "JAM TANGAN",
+  "deskripsi": "Gambar jam dinding dan tangan."
+ },
+ {
+  "index": 7,
+  "file": "0007.jpg",
+  "jawaban": "JAMBU BATU",
+  "deskripsi": "Gambar jam dinding, huruf BU, dan bebatuan."
+ },
+ {
+  "index": 8,
+  "file": "0008.jpg",
+  "jawaban": "MATI RASA",
+  "deskripsi": "Gambar kuburan/pusara dengan tulisan RIP, dan hewan rusa (huruf U diganti A)."
+ },
+ {
+  "index": 9,
+  "file": "0009.jpg",
+  "jawaban": "UDANG REBUS",
+  "deskripsi": "Gambar udang, huruf RE, dan kendaraan bus."
+ },
+ {
+  "index": 10,
+  "file": "0010.jpg",
+  "jawaban": "TAHI LALAT",
+  "deskripsi": "Gambar tahu (huruf U diganti I), dan lalat."
+ },
+ {
+  "index": 11,
+  "file": "0011.jpg",
+  "jawaban": "MINTA UANG",
+  "deskripsi": "Gambar semangkuk mie, huruf N, tas (huruf S dicoret), dan karung tulisan Rp (rupiah)."
+ },
+ {
+  "index": 12,
+  "file": "0012.jpg",
+  "jawaban": "SATU JALAN",
+  "deskripsi": "Gambar dua tusuk sate (huruf E diganti U), dan jalan aspal."
+ },
+ {
+  "index": 13,
+  "file": "0013.jpg",
+  "jawaban": "OBAT NYAMUK",
+  "deskripsi": "Gambar pil obat dan nyamuk."
+ },
+ {
+  "index": 14,
+  "file": "0014.jpg",
+  "jawaban": "MARI MAKAN",
+  "deskripsi": "Gambar orang lari (huruf L diganti M), dan orang makan nasi."
+ },
+ {
+  "index": 15,
+  "file": "0015.jpg",
+  "jawaban": "PISAU TAJAM",
+  "deskripsi": "Gambar pisau, raja (huruf R diganti T), dan huruf M."
+ },
+ {
+  "index": 16,
+  "file": "0016.jpg",
+  "jawaban": "IGA BAKAR",
+  "deskripsi": "Gambar angka 3 (huruf T dicoret), dan akar (ditambah huruf B)."
+ },
+ {
+  "index": 17,
+  "file": "0017.jpg",
+  "jawaban": "DAUN BAYAM",
+  "deskripsi": "Gambar daun, huruf B, dan ayam."
+ },
+ {
+  "index": 18,
+  "file": "0018.jpg",
+  "jawaban": "KAMBING GULING",
+  "deskripsi": "Gambar kambing, dan seruling/suling (huruf S diganti G)."
+ },
+ {
+  "index": 19,
+  "file": "0019.jpg",
+  "jawaban": "AKU SAYANG AYAH",
+  "deskripsi": "Gambar saku (huruf S dicoret), wayang (huruf W diganti S), dan ayam (huruf M diganti H)."
+ },
+ {
+  "index": 20,
+  "file": "0020.jpg",
+  "jawaban": "NASIB BURUK",
+  "deskripsi": "Gambar nasi, huruf B, burung (huruf NG dicoret), dan huruf K."
+ },
+ {
+  "index": 21,
+  "file": "0021.jpg",
+  "jawaban": "RACUN TIKUS",
+  "deskripsi": "Gambar botol beracun (tengkorak) dan tikus."
+ },
+ {
+  "index": 22,
+  "file": "0022.jpg",
+  "jawaban": "LEBIH BAIK",
+  "deskripsi": "Gambar lebah madu (huruf A diganti I) dan kain batik (huruf T dicoret)."
+ },
+ {
+  "index": 23,
+  "file": "0023.jpg",
+  "jawaban": "BUKU CERITA",
+  "deskripsi": "Gambar buku, buah cherry, dan huruf TA."
+ },
+ {
+  "index": 24,
+  "file": "0024.jpg",
+  "jawaban": "TANGAN KESEMUTAN",
+  "deskripsi": "Gambar tangan, huruf KE, semut, dan huruf AN."
+ },
+ {
+  "index": 25,
+  "file": "0025.jpg",
+  "jawaban": "POLISI TIDUR",
+  "deskripsi": "Gambar petugas (polisi) tidur dengan tulisan zzz…"
+ },
+ {
+  "index": 26,
+  "file": "0026.jpg",
+  "jawaban": "HIDUP SENANG",
+  "deskripsi": "Gambar hidung (huruf NG dicoret), huruf P, dan orang berenang (huruf R diganti S)."
+ },
+ {
+  "index": 27,
+  "file": "0027.jpg",
+  "jawaban": "SENAM OTAK",
+  "deskripsi": "Gambar huruf S, angka 6, dan otak."
+ },
+ {
+  "index": 28,
+  "file": "0028.jpg",
+  "jawaban": "TEMPAT MAKAN",
+  "deskripsi": "Gambar huruf T, angka 4, dan orang makan."
+ },
+ {
+  "index": 29,
+  "file": "0029.jpg",
+  "jawaban": "KUCING BELANG",
+  "deskripsi": "Gambar kucing, bel ditekan, dan uang (huruf U dicoret)."
+ },
+ {
+  "index": 30,
+  "file": "0030.jpg",
+  "jawaban": "UNTAIAN BUNGA",
+  "deskripsi": "Gambar unta, ikan (huruf K dicoret), dan bunga."
+ },
+ {
+  "index": 31,
+  "file": "0031.jpg",
+  "jawaban": "RUMAH TANGGA",
+  "deskripsi": "Gambar rumah dan tangga."
+ },
+ {
+  "index": 32,
+  "file": "0032.jpg",
+  "jawaban": "MINUM JAMU",
+  "deskripsi": "Gambar orang minum, jam dinding dan huruf U."
+ },
+ {
+  "index": 33,
+  "file": "0033.jpg",
+  "jawaban": "PETENIS HANDAL",
+  "deskripsi": "Gambar pete (ditambah huruf NIS), dan sandal (huruf S diganti H)."
+ },
+ {
+  "index": 34,
+  "file": "0034.jpg",
+  "jawaban": "HARGA PAS",
+  "deskripsi": "Gambar bandrol harga, huruf P dan kartu remi AS."
+ },
+ {
+  "index": 35,
+  "file": "0035.jpg",
+  "jawaban": "PULANG SEKOLAH",
+  "deskripsi": "Gambar tulang (huruf T diganti P) dan anak sekolah."
+ },
+ {
+  "index": 36,
+  "file": "0036.jpg",
+  "jawaban": "PINJAM KEMEJA",
+  "deskripsi": "Gambar huruf PIN, jam dinding, huruf KE, dan meja."
+ },
+ {
+  "index": 37,
+  "file": "0037.jpg",
+  "jawaban": "JANGKA KAKI",
+  "deskripsi": "Gambar jangkar (huruf R dicoret), dan kaki."
+ },
+ {
+  "index": 38,
+  "file": "0038.jpg",
+  "jawaban": "RUMPUT KERING",
+  "deskripsi": "Gambar rumput, huruf KE, dan ring tinju."
+ },
+ {
+  "index": 39,
+  "file": "0039.jpg",
+  "jawaban": "POHON RAMBUTAN ROBOH",
+  "deskripsi": "Gambar pohonGambar huruf RAM, orang buta, dan huruf NGambar robot (huruf T diganti H)"
+ },
+ {
+  "index": 40,
+  "file": "0040.jpg",
+  "jawaban": "RADIASI MATAHARI",
+  "deskripsi": "Gambar radio (huruf O dicoret), dasi (huruf D dicoret), dan matahari."
+ },
+ {
+  "index": 41,
+  "file": "0041.jpg",
+  "jawaban": "BUAH TANGAN",
+  "deskripsi": "Gambar buah-buahan dan tangan."
+ },
+ {
+  "index": 42,
+  "file": "0042.jpg",
+  "jawaban": "BATU AKIK",
+  "deskripsi": "Gambar ratu (huruf R diganti B), huruf A, dan kok/bola bulutangkis (huruf O diganti I)."
+ },
+ {
+  "index": 43,
+  "file": "0043.jpg",
+  "jawaban": "UANG HABIS",
+  "deskripsi": "Gambar uang, huruf HA, dan kendaraan bus/bis."
+ },
+ {
+  "index": 44,
+  "file": "0044.jpg",
+  "jawaban": "MENANGKAP ULAR",
+  "deskripsi": "Gambar orang menang (juara), huruf KAP, dan ular."
+ },
+ {
+  "index": 45,
+  "file": "0045.jpg",
+  "jawaban": "PANJANG UMUR",
+  "deskripsi": "Gambar ranjang/kasur (huruf R diganti P) dan sumur (huruf S dicoret)."
+ },
+ {
+  "index": 46,
+  "file": "0046.jpg",
+  "jawaban": "JALAN BECEK",
+  "deskripsi": "Gambar jalan dan kendaraan becak (huruf A diganti E)."
+ },
+ {
+  "index": 47,
+  "file": "0047.jpg",
+  "jawaban": "DARAH MUDA",
+  "deskripsi": "Gambar darah dan kuda (huruf K diganti M)."
+ },
+ {
+  "index": 48,
+  "file": "0048.jpg",
+  "jawaban": "RAJIN BELAJAR",
+  "deskripsi": "Gambar huruf RA, jin dan orang belajar."
+ },
+ {
+  "index": 49,
+  "file": "0049.jpg",
+  "jawaban": "PANCING IKAN",
+  "deskripsi": "Gambar panci, huruf NG, dan ikan."
+ },
+ {
+  "index": 50,
+  "file": "0050.jpg",
+  "jawaban": "DAUR ULANG",
+  "deskripsi": "Gambar daun (huruf N diganti R) dan tulang (huruf T dicoret)."
+ },
+ {
+  "index": 51,
+  "file": "0051.jpg",
+  "jawaban": "PELAMPUNG RENANG",
+  "deskripsi": "Gambar alat pel, lampu, huruf NG, dan orang berenang."
+ },
+ {
+  "index": 52,
+  "file": "0052.jpg",
+  "jawaban": "CALON PENARI",
+  "deskripsi": "Gambar galon (huruf G diganti C), pena, dan huruf RI."
+ },
+ {
+  "index": 53,
+  "file": "0053.jpg",
+  "jawaban": "PATAH HATI",
+  "deskripsi": "Gambar kayu dipatahkan dan hati."
+ },
+ {
+  "index": 54,
+  "file": "0054.jpg",
+  "jawaban": "FERMENTASI SUSU",
+  "deskripsi": "Gambar permen (huruf P diganti F), tas, huruf I, dan susu."
+ },
+ {
+  "index": 55,
+  "file": "0055.jpg",
+  "jawaban": "PENDUDUK ASLI",
+  "deskripsi": "Gambar huruf PEN, orang duduk, kartu AS remi, dan huruf LI."
+ },
+ {
+  "index": 56,
+  "file": "0056.jpg",
+  "jawaban": "KAPAL KERUK",
+  "deskripsi": "Gambar kapal dan buah jeruk (huruf J diganti K)."
+ },
+ {
+  "index": 57,
+  "file": "0057.jpg",
+  "jawaban": "SAKIT PERUT",
+  "deskripsi": "Gambar orang sakit, pegas (per), dan huruf UT."
+ },
+ {
+  "index": 58,
+  "file": "0058.jpg",
+  "jawaban": "KOMPUTER LELET",
+  "deskripsi": "Gambar komputer, lele, dan huruf T."
+ },
+ {
+  "index": 59,
+  "file": "0059.jpg",
+  "jawaban": "SEBELAS KORBAN KEBAKARAN",
+  "deskripsi": "Gambar huruf SE, dan gelas (huruf G diganti B)Gambar ekor (huruf E dicoret), dan ban/rodaGambar kera (huruf R diganti B), dan koran (huruf O diganti A)."
+ },
+ {
+  "index": 60,
+  "file": "0060.jpg",
+  "jawaban": "PEMIMPIN BANGSA",
+  "deskripsi": "Gambar huruf PE, orang tidur, huruf N, huruf B, dan angsa/unggas/itik."
+ },
+ {
+  "index": 61,
+  "file": "0061.jpg",
+  "jawaban": "KERAMIK LANTAI",
+  "deskripsi": "Gambar kera/monyet, mix/microphone, dan rantai (huruf R diganti L)."
+ },
+ {
+  "index": 62,
+  "file": "0062.jpg",
+  "jawaban": "ANGKAT KAKI",
+  "deskripsi": "Gambar angka 1 s/d 9, huruf T, dan kaki."
+ },
+ {
+  "index": 63,
+  "file": "0063.jpg",
+  "jawaban": "TANDUK SAPI",
+  "deskripsi": "Gambar tandu, huruf K, dan sapi."
+ },
+ {
+  "index": 64,
+  "file": "0064.jpg",
+  "jawaban": "KUNCIR KUDA",
+  "deskripsi": "Gambar kunci, huruf R, dan kuda."
+ },
+ {
+  "index": 65,
+  "file": "0065.jpg",
+  "jawaban": "SURAT PERIJINAN",
+  "deskripsi": "Gambar amplop surat, peri/malaikat, jin dan huruf AN."
+ },
+ {
+  "index": 66,
+  "file": "0066.jpg",
+  "jawaban": "GAGAL JANTUNG",
+  "deskripsi": "Gambar burung gagak (huruf K diganti L) dan jantung."
+ },
+ {
+  "index": 67,
+  "file": "0067.jpg",
+  "jawaban": "MENITI WAKTU",
+  "deskripsi": "Gambar peniti (huruf P diganti M) dan jam."
+ },
+ {
+  "index": 68,
+  "file": "0068.jpg",
+  "jawaban": "HITUNG PERSENTASE",
+  "deskripsi": "Gambar hidung (huruf D diganti T), per/pegas, huruf SEN, tas, dan huruf E."
+ },
+ {
+  "index": 69,
+  "file": "0069.jpg",
+  "jawaban": "PASUKAN KHUSUS",
+  "deskripsi": "Gambar paku (huruf K diganti S), ikan (huruf I dicoret), huruf KH, dan usus."
+ },
+ {
+  "index": 70,
+  "file": "0070.jpg",
+  "jawaban": "PULAU BATAM",
+  "deskripsi": "Gambar pulau ditengah laut, batu bata merah, dan huruf M."
+ },
+ {
+  "index": 71,
+  "file": "0071.jpg",
+  "jawaban": "GELANG PERAK",
+  "deskripsi": "Gambar tangan memakai gelang, per/pegas dan rak."
+ },
+ {
+  "index": 72,
+  "file": "0072.jpg",
+  "jawaban": "JAMU KUAT",
+  "deskripsi": "Gambar jamur (huruf R dicoret), dan orang berotot."
+ },
+ {
+  "index": 73,
+  "file": "0073.jpg",
+  "jawaban": "MATADOR BANTENG",
+  "deskripsi": "Gambar mata, huruf DOR, ban (roda) dan tank."
+ },
+ {
+  "index": 74,
+  "file": "0074.jpg",
+  "jawaban": "KURANG PEDAS",
+  "deskripsi": "Gambar kura-kura, huruf NG, pedang (huruf NG dicoret), dan huruf S."
+ },
+ {
+  "index": 75,
+  "file": "0075.jpg",
+  "jawaban": "DATANG PETAKA",
+  "deskripsi": "Gambar huruf DA, tang, peta, dan huruf KA."
+ },
+ {
+  "index": 76,
+  "file": "0076.jpg",
+  "jawaban": "BAU BADAN",
+  "deskripsi": "Gambar paku (huruf T dicoret), dan badak (huruf K diganti N)."
+ },
+ {
+  "index": 77,
+  "file": "0077.jpg",
+  "jawaban": "KOPI SUSU",
+  "deskripsi": "Gambar topi (huruf T diganti K) dan susu."
+ },
+ {
+  "index": 78,
+  "file": "0078.jpg",
+  "jawaban": "TANDA JASA",
+  "deskripsi": "Gambar tenda (huruf E diganti A) dan baju/jas (dengan huruf A)."
+ },
+ {
+  "index": 79,
+  "file": "0079.jpg",
+  "jawaban": "KITA HARUS HORMATI BUNDA",
+  "deskripsi": "Gambar pita (huruf P diganti K).Gambar paru-paru (huruf P diganti H) dan huruf S.Gambar orang hormat, huruf I, dan bunga (huruf G diganti D)."
+ },
+ {
+  "index": 80,
+  "file": "0080.jpg",
+  "jawaban": "TANAH AIR",
+  "deskripsi": "Gambar panah (huruf P diganti T) dan tetesan air."
+ },
+ {
+  "index": 81,
+  "file": "0081.jpg",
+  "jawaban": "DEMAM TINGGI",
+  "deskripsi": "Gambar orang sakit demam, tang (huruf A diganti I), dan huruf GI."
+ },
+ {
+  "index": 82,
+  "file": "0082.jpg",
+  "jawaban": "UKURAN SEPATU",
+  "deskripsi": "Gambar huruf U, kura-kura, huruf N, dan sepatu."
+ },
+ {
+  "index": 83,
+  "file": "0083.jpg",
+  "jawaban": "SATELIT INDONESIA",
+  "deskripsi": "Gambar sate, huruf LIT, dan bendera Indonesia."
+ },
+ {
+  "index": 84,
+  "file": "0084.jpg",
+  "jawaban": "ANGKATAN PERANG",
+  "deskripsi": "Gambar orang mengangkat benda, huruf AN, dan pedang (huruf D diganti R)."
+ },
+ {
+  "index": 85,
+  "file": "0085.jpg",
+  "jawaban": "KARTU NAMA",
+  "deskripsi": "Gambar kartu remi dan naga (huruf G diganti M)."
+ },
+ {
+  "index": 86,
+  "file": "0086.jpg",
+  "jawaban": "TAHAN AMARAH",
+  "deskripsi": "Gambar daging paha (huruf P diganti T), huruf N, dan orang marah (ditambah huruf A)."
+ },
+ {
+  "index": 87,
+  "file": "0087.jpg",
+  "jawaban": "DEKORASI RUANG",
+  "deskripsi": "Gambar huruf D, ekor, dasi (huruf D dicoret), huruf R, dan uang."
+ },
+ {
+  "index": 88,
+  "file": "0088.jpg",
+  "jawaban": "KRITIK TAJAM",
+  "deskripsi": "Gambar huruf KR, bebek/itik, huruf TA, dan jam."
+ },
+ {
+  "index": 89,
+  "file": "0089.jpg",
+  "jawaban": "TARIF BULANAN",
+  "deskripsi": "Gambar orang menari, huruf F, bulan, dan huruf AN."
+ },
+ {
+  "index": 90,
+  "file": "0090.jpg",
+  "jawaban": "LABA BISNIS",
+  "deskripsi": "Gambar laba-laba, dan bus (dengan huruf NIS)."
+ },
+ {
+  "index": 91,
+  "file": "0091.jpg",
+  "jawaban": "KERANGKA RUMAH",
+  "deskripsi": "Gambar kerang, huruf KA, dan rumah."
+ },
+ {
+  "index": 92,
+  "file": "0092.jpg",
+  "jawaban": "ASAH GOLOK",
+  "deskripsi": "Gambar asap pabrik (huruf P diganti H), jala gol, dan huruf OK."
+ },
+ {
+  "index": 93,
+  "file": "0093.jpg",
+  "jawaban": "CAKAR KUCING",
+  "deskripsi": "Gambar huruf C, akar, dan kucing."
+ },
+ {
+  "index": 94,
+  "file": "0094.jpg",
+  "jawaban": "PIRING TERBANG",
+  "deskripsi": "Gambar ring bersayap (ditambah huruf PI)."
+ },
+ {
+  "index": 95,
+  "file": "0095.jpg",
+  "jawaban": "BERUANG KUTUB",
+  "deskripsi": "Gambar beruang, kutu, dan huruf B."
+ },
+ {
+  "index": 96,
+  "file": "0096.jpg",
+  "jawaban": "CALON MERTUA",
+  "deskripsi": "Gambar balon (huruf B diganti C), huruf MER, dan orang tua."
+ },
+ {
+  "index": 97,
+  "file": "0097.jpg",
+  "jawaban": "PINTU TOBAT",
+  "deskripsi": "Gambar pintu, huruf T, dan obat."
+ },
+ {
+  "index": 98,
+  "file": "0098.jpg",
+  "jawaban": "PENYUMBATAN PIPA",
+  "deskripsi": "Gambar penyu/kura-kura (dengan huruf M), bata (dengna huruf N), dan pipa."
+ },
+ {
+  "index": 99,
+  "file": "0099.jpg",
+  "jawaban": "KERAJINAN BUATAN WARGA KAMPUNG",
+  "deskripsi": "Gambar kera, jin, dan huruf AN.Gambar huruf BU, dan awan (huruf W diganti T).Gambar bandrol harga (huruf H diganti W), lampu (huruf L diganti K), dan huruf NG."
+ },
+ {
+  "index": 100,
+  "file": "0100.jpg",
+  "jawaban": "KAWAN SERUMAH",
+  "deskripsi": "Gambar huruf K, awan, tanda seru, dan huruf MAH."
+ },
+ {
+  "index": 101,
+  "file": "0101.jpg",
+  "jawaban": "DUA ANAK",
+  "deskripsi": "Gambar dua jari dan anak."
+ },
+ {
+  "index": 102,
+  "file": "0102.jpg",
+  "jawaban": "BUNGA IMITASI",
+  "deskripsi": "Gambar bunga, mie (ditambah huruf I), tas, dan huruf I."
+ },
+ {
+  "index": 103,
+  "file": "0103.jpg",
+  "jawaban": "BENDERA PARTAI",
+  "deskripsi": "Gambar bendera, ikan pari (huruf I dicoret) dan tai (kotoran)."
+ },
+ {
+  "index": 104,
+  "file": "0104.jpg",
+  "jawaban": "TIDUR SIANG",
+  "deskripsi": "Gambar orang tidur dan tanda silang (huruf L dicoret)."
+ },
+ {
+  "index": 105,
+  "file": "0105.jpg",
+  "jawaban": "MERAKIT SEPEDA",
+  "deskripsi": "Gambar merak, huruf IT, dan sepeda."
+ },
+ {
+  "index": 106,
+  "file": "0106.jpg",
+  "jawaban": "SEKITAR PASAR",
+  "deskripsi": "Gambar orang maen ski, penari (huruf I dicoret) dan pagar (huruf G diganti S)."
+ },
+ {
+  "index": 107,
+  "file": "0107.jpg",
+  "jawaban": "GIGIT JARI",
+  "deskripsi": "Gambar gigi, huruf T, dan jari tangan."
+ },
+ {
+  "index": 108,
+  "file": "0108.jpg",
+  "jawaban": "KOLAM SUSU",
+  "deskripsi": "Gambar Kembang Kol, huruf AM, dan susu kemasan."
+ },
+ {
+  "index": 109,
+  "file": "0109.jpg",
+  "jawaban": "KEPALA SUKU",
+  "deskripsi": "Gambar kepala dan buku (huruf B diganti S)."
+ },
+ {
+  "index": 110,
+  "file": "0110.jpg",
+  "jawaban": "WAJAH KUSAM",
+  "deskripsi": "Gambar wajan (huruf N diganti H), rusa (huruf R diganti K), dan huruf M."
+ },
+ {
+  "index": 111,
+  "file": "0111.jpg",
+  "jawaban": "KACANG POLONG",
+  "deskripsi": "Gambar kaca (dengan huruf NG) dan hantu pocong (huruf C diganti L)."
+ },
+ {
+  "index": 112,
+  "file": "0112.jpg",
+  "jawaban": "NAFAS CINTA",
+  "deskripsi": "Gambar vas bunga berlogo hati (dengan huruf NA)."
+ },
+ {
+  "index": 113,
+  "file": "0113.jpg",
+  "jawaban": "BANDAR TEKOR",
+  "deskripsi": "Gambar ban, huruf DAR, dan teko (dengan huruf R)."
+ },
+ {
+  "index": 114,
+  "file": "0114.jpg",
+  "jawaban": "KOREKSI GURU",
+  "deskripsi": "Gambar korek (dengan huruf SI), dan guru."
+ },
+ {
+  "index": 115,
+  "file": "0115.jpg",
+  "jawaban": "MOBIL MOBILAN",
+  "deskripsi": "Gambar dua mobil (dengan huruf AN)."
+ },
+ {
+  "index": 116,
+  "file": "0116.jpg",
+  "jawaban": "GULALI MATANG",
+  "deskripsi": "Gambar toples gula yang dikerubungi semut (dengan huruf LI), mata, dan huruf NG."
+ },
+ {
+  "index": 117,
+  "file": "0117.jpg",
+  "jawaban": "BORONG BAJU",
+  "deskripsi": "Gambar bor, tong (huruf T dicoret), dan batu (huruf T diganti J)."
+ },
+ {
+  "index": 118,
+  "file": "0118.jpg",
+  "jawaban": "HUTAN GUNDUL",
+  "deskripsi": "Gambar hujan (huruf J diganti T) dan orang gundul."
+ },
+ {
+  "index": 119,
+  "file": "0119.jpg",
+  "jawaban": "SUPIR MOBIL TINJA SEDANG TIDUR / SUPIR MOBIL TINJA SEDANG KECAPEKAN",
+  "deskripsi": "Gambar huruf SU, buah pir, dan mobil.Gambar petinju (huruf U diganti A), dan pedang (huruf P diganti S).Gambar orang tidur. *Gambar kecap dan ikan."
+ },
+ {
+  "index": 120,
+  "file": "0120.jpg",
+  "jawaban": "BELUM DEWASA",
+  "deskripsi": "Gambar belut (huruf T diganti M) dan malaikat/dewa (ditambah huruf SA)."
+ },
+ {
+  "index": 121,
+  "file": "0121.jpg",
+  "jawaban": "KESELAMATAN PRESIDEN",
+  "deskripsi": "Gambar huruf KE, orang menyelam, mata, huruf N, dan presiden."
+ },
+ {
+  "index": 122,
+  "file": "0122.jpg",
+  "jawaban": "DAUN PANDAN",
+  "deskripsi": "Gambar daun, panda, dan huruf N."
+ },
+ {
+  "index": 123,
+  "file": "0123.jpg",
+  "jawaban": "BUAH BIBIR",
+  "deskripsi": "Gambar buah-buahan yang mempunyai bibir."
+ },
+ {
+  "index": 124,
+  "file": "0124.jpg",
+  "jawaban": "MALAM KELABU",
+  "deskripsi": "Gambar bulan, huruf KE, dan labu."
+ },
+ {
+  "index": 125,
+  "file": "0125.jpg",
+  "jawaban": "DARAH TINGGI",
+  "deskripsi": "Gambar darah merah empat, salah satunya lebih tinggi dari yang lain."
+ },
+ {
+  "index": 126,
+  "file": "0126.jpg",
+  "jawaban": "LAPANG DADA",
+  "deskripsi": "Gambar lapangan sepakbola dan dada."
+ },
+ {
+  "index": 127,
+  "file": "0127.jpg",
+  "jawaban": "SEDOT WC",
+  "deskripsi": "Gambar dot (ditambah huruf SE), dan huruf WC."
+ },
+ {
+  "index": 128,
+  "file": "0128.jpg",
+  "jawaban": "JEMBATAN LAYANG",
+  "deskripsi": "Gambar lem (huruf L diganti J), bata merah, huruf N, dan layangan."
+ },
+ {
+  "index": 129,
+  "file": "0129.jpg",
+  "jawaban": "BUNGA SAKURA",
+  "deskripsi": "Gambar bunga matahari dan saku (dengan huruf RA)."
+ },
+ {
+  "index": 130,
+  "file": "0130.jpg",
+  "jawaban": "BALING PESAWAT",
+  "deskripsi": "Gambar orang bali, huruf NG, dan pesawat terbang."
+ },
+ {
+  "index": 131,
+  "file": "0131.jpg",
+  "jawaban": "ANJING TETANGGA",
+  "deskripsi": "Gambar anjing dan tangga (yang membentuk pola TE)."
+ },
+ {
+  "index": 132,
+  "file": "0132.jpg",
+  "jawaban": "GUDANG LAMPION",
+  "deskripsi": "Gambar huruf G, udang, lampu (huruf U dicoret), dan pion catur."
+ },
+ {
+  "index": 133,
+  "file": "0133.jpg",
+  "jawaban": "SAMBAL KECAP",
+  "deskripsi": "Gambar sambal dan kecap."
+ },
+ {
+  "index": 134,
+  "file": "0134.jpg",
+  "jawaban": "KEONG RACUN",
+  "deskripsi": "Gambar keong/siput dan tanda racun."
+ },
+ {
+  "index": 135,
+  "file": "0135.jpg",
+  "jawaban": "KUALITAS FILM",
+  "deskripsi": "Gambar orang pamer otot (huruf T dicoret), pita (huruf P diganti L), huruf S, dan rol film."
+ },
+ {
+  "index": 136,
+  "file": "0136.jpg",
+  "jawaban": "KOPERASI MANDIRI",
+  "deskripsi": "Gambar koper, dasi (huruf D dicoret), dan orang mandi (dengan huruf RI)."
+ },
+ {
+  "index": 137,
+  "file": "0137.jpg",
+  "jawaban": "GEJALA AWAL",
+  "deskripsi": "Gambar huruf GE, jaring/jala dan awan (huruf N diganti L)."
+ },
+ {
+  "index": 138,
+  "file": "0138.jpg",
+  "jawaban": "SOLIDARITAS BURUH",
+  "deskripsi": "Gambar huruf S, oli, jari tangan (huruf J diganti D), tas, burung (huruf NG dicoret), dan huruf H."
+ },
+ {
+  "index": 139,
+  "file": "0139.jpg",
+  "jawaban": "TAK TAHU ARAH JALAN PULANG",
+  "deskripsi": "Gambar orang botak (huruf BO dicoret) dan tahu.Gambar darah (huruf D dicoret).Gambar jalan dan tulang (huruf T diganti P)."
+ },
+ {
+  "index": 140,
+  "file": "0140.jpg",
+  "jawaban": "MASA REFORMASI",
+  "deskripsi": "Gambar mata (huruf T diganti S), huruf R, ekor (huruf K diganti F), emas (huruf E dicoret), dan huruf I."
+ },
+ {
+  "index": 141,
+  "file": "0141.jpg",
+  "jawaban": "LINGKARAN SETAN",
+  "deskripsi": "Gambar setan dalam lingkaran merah."
+ },
+ {
+  "index": 142,
+  "file": "0142.jpg",
+  "jawaban": "BERAT BAJA",
+  "deskripsi": "Gambar orang buang air besar/berak (huruf K diganti T) dan raja (huruf R diganti B)."
+ },
+ {
+  "index": 143,
+  "file": "0143.jpg",
+  "jawaban": "GULAT JEPANG",
+  "deskripsi": "Gambar ulat (ditambah huruf G) dan bendera Jepang."
+ },
+ {
+  "index": 144,
+  "file": "0144.jpg",
+  "jawaban": "TENDANG SELANGKANGAN",
+  "deskripsi": "Gambar tenda, huruf NG, selang, dan tangan (huruf T diganti K)."
+ },
+ {
+  "index": 145,
+  "file": "0145.jpg",
+  "jawaban": "AKAL BULUS",
+  "deskripsi": "Gambar otak/pikiran/akal, bulu, dan huruf S."
+ },
+ {
+  "index": 146,
+  "file": "0146.jpg",
+  "jawaban": "DISTRIBUSI GAS",
+  "deskripsi": "Gambar bus (huruf B diganti D), penari (huruf A dicoret), busi, huruf G, dan kartu AS."
+ },
+ {
+  "index": 147,
+  "file": "0147.jpg",
+  "jawaban": "MENANAK NASI",
+  "deskripsi": "Gambar huruf MEN, anak, dan nasi."
+ },
+ {
+  "index": 148,
+  "file": "0148.jpg",
+  "jawaban": "KERACUNAN FORMALIN",
+  "deskripsi": "Gambar kera, orang Cina (huruf I diganti A), huruf N, bor (huruf B diganti F), dan maling (huruf G dicoret)."
+ },
+ {
+  "index": 149,
+  "file": "0149.jpg",
+  "jawaban": "SEMESTA RAYA",
+  "deskripsi": "Gambar orang melakukan smash (voli), huruf TA, dan raja (huruf J diganti Y)."
+ }
+]
