@@ -1,0 +1,43 @@
+name: Mirror Tebak Gambar
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/mirror-tebakgambar.yml", "mirror.py"]
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Index awal"
+        required: false
+        default: "0"
+      limit:
+        description: "Jumlah gambar"
+        required: false
+        default: "150"
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download gambar dari cademedia
+        env:
+          START: ${{ inputs.start || '0' }}
+          LIMIT: ${{ inputs.limit || '150' }}
+        run: python3 mirror.py
+      - name: Push branch tebakgambar-img
+        run: |
+          mkdir -p /tmp/out
+          cp -r images manifest.json /tmp/out/
+          git config user.email "actions@github.com"
+          git config user.name "github-actions[bot]"
+          git checkout --orphan tebakgambar-img
+          git rm -rf . || true
+          cp -r /tmp/out/images .
+          cp /tmp/out/manifest.json .
+          git add images manifest.json
+          git commit -m "Mirror tebakgambar images batch ${{ inputs.start || '0' }}-${{ inputs.limit || '150' }}"
+          git push origin tebakgambar-img
