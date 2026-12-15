@@ -1,4 +1,4 @@
-import asyncio, os, urllib.request, urllib.parse
+import asyncio, json, os, urllib.request, urllib.parse
 import edge_tts
 
 TEXT = 'WAWAN X HOUND'
@@ -24,6 +24,14 @@ async def gen_edge():
         except Exception as e:
             print(label, voice, 'GAGAL', e)
 
+async def gen_one(req):
+    rid = str(req.get('id', 'manual'))
+    text = str(req.get('text', TEXT))[:500]
+    voice = str(req.get('voice', 'id-ID-ArdiNeural'))
+    path = f'samples/req-{rid}.mp3'
+    await edge_tts.Communicate(text, voice).save(path)
+    print('request', rid, voice, os.path.getsize(path))
+
 def gen_google():
     for label, tl in [('google-id', 'id'), ('google-en', 'en')]:
         path = f'samples/{label}.mp3'
@@ -39,6 +47,14 @@ def gen_google():
         except Exception as e:
             print(label, 'GAGAL', e)
 
-asyncio.run(gen_edge())
-gen_google()
-print('selesai:', sorted(os.listdir('samples')))
+async def main():
+    if os.path.exists('gen_tts_request.json'):
+        with open('gen_tts_request.json') as f:
+            req = json.load(f)
+        await gen_one(req)
+    else:
+        await gen_edge()
+    gen_google()
+    print('selesai:', sorted(os.listdir('samples')))
+
+asyncio.run(main())

@@ -3,7 +3,7 @@ name: TTS Samples
 on:
   push:
     branches: [main]
-    paths: [".github/workflows/tts-samples.yml", "gen_tts.py"]
+    paths: [".github/workflows/tts-samples.yml", "gen_tts.py", "gen_tts_request.json"]
   workflow_dispatch:
 
 permissions:
@@ -28,5 +28,5 @@ jobs:
           git rm -rf . || true
           cp -r /tmp/out/samples .
           git add samples
-          git commit -m "TTS samples WAWAN X HOUND"
-          git push origin tts-samples
+          git commit -m "TTS samples WAWAN X HOUND / request"
+          git push --force origin tts-samples
